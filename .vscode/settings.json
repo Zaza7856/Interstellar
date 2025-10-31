@@ -22,5 +22,7 @@
     "env-*": true,
     "Failed.html": true,
     "static/assets/js/fa.js": true
-  }
+  },
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "python-envs.pythonProjects": []
 }
